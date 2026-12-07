@@ -1,5 +1,6 @@
 # School Management System
 
+
 A PHP and MySQL web application for managing student records and reviewing school fee settings. The project was created as an academic system-analysis-and-design project.
 
 ## Features
